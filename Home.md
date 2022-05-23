@@ -1,0 +1,47 @@
+# 우리뭐먹지 프로젝트
+## 프로젝트 소개
+- 팀원
+   - iOS : [호댕](https://github.com/yanghojoon), [애플사이다](https://github.com/just1103)
+   - 서버 : [핸손](https://github.com/handsone-u)  
+- 진행 기간
+    - 기획: 2022.03.27 ~ 2022.04.18
+    - 개발: 2022.05.19 ~ 진행 중
+- Architecture : MVVM-C (ViewModel 복잡도 증가 시 CleanArchitecture 적용 예정)
+- ⚙️ 기술 스택    
+    - 개발 환경 
+        - iOS: swift 5, xcode 13.4
+        - 서버: Java 17, IntelliJ IDEA
+    - 라이브러리: RxSwift, Firebase, RealM, SwiftLint, Spring boot, Lottie
+    - Deployment Target : iOS 14.0   
+
+## 그라운드 룰
+- [Code Convention](https://github.com/just1103/WhatWeEat/wiki/Code-Convention)
+- [Commit Convention](https://github.com/just1103/WhatWeEat/wiki/Commit-Convention)
+- 협업
+   - 사용자가 잘 사용할 수 있는 서비스 구현을 목표로 하자. (포트폴리오가 목적이 아니다.)
+   - 출시하지 않으면 시작하지 않은 것과 같다.
+   - 객사오와 TDD을 염두에 두고 진행하자.
+   - Xcode 버전을 통일시키고, MacOS 및 Xcode 버전을 유지하자. (버그 발생 및 충돌 방지)
+
+## 로직
+- [메뉴 DB 및 메뉴추천 로직](https://docs.google.com/spreadsheets/d/1iYE7jHOpe_znodZOrg_1Y79_6pmGNC5TpkhEP2yIJFc/edit#gid=0)
+- 프로젝트 와이어프레임 ([Figma](https://www.figma.com/file/c5SLMn7VqX75hMMIPOS7GR/Eat?node-id=0%3A1))
+
+## Step별 프로젝트 명세서
+
+## 주간 일정
+|일정|주제|내용|
+|-|-|-|
+|3월 Week-5|💡 아이디어 회의|브레인 스토밍, 와이어프레임 및 Figma 작성|
+|4월 Week-1|💡 기술 난이도 및 구현 방향 설정|서버 관련 피드백 요청|
+|4월 Week-2|🌐  DB 및 서버 API 설계|메뉴 DB 및 메뉴 추천로직 개발, 서버개발자 합류|
+|4월 Week-3|🍙  비즈니스 로직 설계|iOS 관련 피드백 요청, MVP 설정|
+|4월 Week-4|사전학습|객사오, MVVM, RxSwift 등 적용하여 사전 프로젝트 구현|
+|5월 Week-1|사전학습 및 서버 개발|MVVM, RxSwift 등 적용하여 사전 프로젝트 구현, 서버 개발|
+|5월 Week-2|사전학습 및 서버 개발|MVVM, RxSwift 등 적용하여 사전 프로젝트 구현, 서버 개발|
+|5월 Week-3|🍎 iOS 개발 착수|그라운드 룰 재설정, Figma 구체화, STEP 명세서 작성|
+|5월 Week-4|||
+|6월 Week-1|||
+|6월 Week-2|||
+|6월 Week-3|||
+|6월 Week-4|||
