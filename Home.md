@@ -28,6 +28,10 @@
 - 프로젝트 와이어프레임 ([Figma](https://www.figma.com/file/c5SLMn7VqX75hMMIPOS7GR/Eat?node-id=0%3A1))
 
 ## Step별 프로젝트 명세서
+### STEP1. Launch Screen 및 Onboarding 페이지 구현
+### STEP2. Home 화면 및 설정 화면 구현
+### STEP3. 미니게임 구현
+### STEP4. 추천메뉴 결과 화면 및 식당 지도 구현
 
 ## 주간 일정
 |일정|주제|내용|
