@@ -29,7 +29,12 @@
 
 ## Step별 프로젝트 명세서
 ### STEP1. Launch Screen 및 Onboarding 페이지 구현
+- [PR-1. Feature/landing: 앱을 처음 실행하는 경우 온보딩 페이지를 실행하도록 합니다](https://github.com/just1103/WhatWeEat/pull/1)
+- [PR-2. RealM 연동하여 못먹는음식 데이터를 Local DB에 저장합니다](https://github.com/just1103/WhatWeEat/pull/2)
 ### STEP2. Home 화면 및 설정 화면 구현
+- [PR-3. 앱 최초실행 시 OnboardingPage, 그 이후에는 MainTabBarController의 Home 화면을 보여줍니다](https://github.com/just1103/WhatWeEat/pull/3)
+- [PR-4. 함께메뉴결정 탭 및 혼밥메뉴결정 탭의 미니게임 준비 화면을 보여줍니다](https://github.com/just1103/WhatWeEat/pull/4)
+- [PR-5. 네트워크를 구현하여 홈 탭 및 함께메뉴결정 탭에 서버 데이터를 반영합니다.](https://github.com/just1103/WhatWeEat/pull/5)
 ### STEP3. 미니게임 구현
 ### STEP4. 추천메뉴 결과 화면 및 식당 지도 구현
 
