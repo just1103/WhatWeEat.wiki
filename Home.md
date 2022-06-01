@@ -34,7 +34,7 @@
 ### STEP2. Home 화면 및 설정 화면 구현
 - [PR-3. 앱 최초실행 시 OnboardingPage, 그 이후에는 MainTabBarController의 Home 화면을 보여줍니다](https://github.com/just1103/WhatWeEat/pull/3)
 - [PR-4. 함께메뉴결정 탭 및 혼밥메뉴결정 탭의 미니게임 준비 화면을 보여줍니다](https://github.com/just1103/WhatWeEat/pull/4)
-- [PR-5. 네트워크를 구현하여 홈 탭 및 함께메뉴결정 탭에 서버 데이터를 반영합니다.](https://github.com/just1103/WhatWeEat/pull/5)
+- [PR-5. 네트워크를 구현하여 홈 탭 및 함께메뉴결정 탭에 서버 데이터를 반영합니다](https://github.com/just1103/WhatWeEat/pull/5)
 ### STEP3. 미니게임 구현
 ### STEP4. 추천메뉴 결과 화면 및 식당 지도 구현
 
