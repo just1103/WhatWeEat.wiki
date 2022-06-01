@@ -22,6 +22,9 @@
    - 출시하지 않으면 시작하지 않은 것과 같다.
    - 객사오와 TDD을 염두에 두고 진행하자.
    - Xcode 버전을 통일시키고, MacOS 및 Xcode 버전을 유지하자. (버그 발생 및 충돌 방지)
+   - `GitHub PR로 협업하기`를 통해 프로젝트를 관리했습니다.
+      - 새로운 Feature를 추가할 때마다 아래의 양식으로 PR을 작성하여 프로젝트 히스토리 (배경, 작업 내용, 테스트 방법 등)를 관리합니다.
+      - PR Label (bug, emergency, feature)을 사용하여 작업을 구분했습니다.
 
 ## 로직
 - [메뉴 DB 및 메뉴추천 로직](https://docs.google.com/spreadsheets/d/1iYE7jHOpe_znodZOrg_1Y79_6pmGNC5TpkhEP2yIJFc/edit#gid=0)
