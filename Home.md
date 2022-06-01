@@ -53,8 +53,8 @@
 |5월 Week-1|사전학습 및 서버 개발|MVVM, RxSwift 등 적용하여 사전 프로젝트 구현, 서버 개발|
 |5월 Week-2|사전학습 및 서버 개발|MVVM, RxSwift 등 적용하여 사전 프로젝트 구현, 서버 개발|
 |5월 Week-3|🍎 iOS 개발 착수|그라운드 룰 재설정, Figma 구체화, STEP 명세서 작성|
-|5월 Week-4|iOS STEP 1, 2 개발|Launch Screen 및 Onboarding 페이지 구현, Home 화면 및 설정 화면 구현|
-|6월 Week-1|||
+|5월 Week-4|iOS STEP 1 개발|Launch Screen 및 Onboarding 페이지 구현, 디자이너 합류 및 디자인 컨셉 설정|
+|6월 Week-1|iOS STEP 2 개발|Home 화면 및 설정 화면 구현|
 |6월 Week-2|||
 |6월 Week-3|||
 |6월 Week-4|||
