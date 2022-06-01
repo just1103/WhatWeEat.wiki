@@ -26,11 +26,12 @@
       - 새로운 Feature를 추가할 때마다 아래의 양식으로 PR을 작성하여 프로젝트 히스토리 (배경, 작업 내용, 테스트 방법 등)를 관리합니다.
       - PR Label (bug, emergency, feature)을 사용하여 작업을 구분했습니다.
 
-## 로직
+## 로직 및 Reference
 - [메뉴 DB 및 메뉴추천 로직](https://docs.google.com/spreadsheets/d/1iYE7jHOpe_znodZOrg_1Y79_6pmGNC5TpkhEP2yIJFc/edit#gid=0)
 - 프로젝트 와이어프레임 ([Figma](https://www.figma.com/file/c5SLMn7VqX75hMMIPOS7GR/Eat?node-id=0%3A1))
+- 서버 API (추가 예정)
 
-## Step별 프로젝트 명세서
+## 프로젝트 명세서
 ### STEP1. Launch Screen 및 Onboarding 페이지 구현
 - [PR-1. Feature/landing: 앱을 처음 실행하는 경우 온보딩 페이지를 실행하도록 합니다](https://github.com/just1103/WhatWeEat/pull/1)
 - [PR-2. RealM 연동하여 못먹는음식 데이터를 Local DB에 저장합니다](https://github.com/just1103/WhatWeEat/pull/2)
