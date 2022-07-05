@@ -4,7 +4,7 @@
    - iOS : [호댕](https://github.com/yanghojoon), [애플사이다](https://github.com/just1103)
    - 서버 : [핸손](https://github.com/handsone-u)  
    - 앱 디자인 : 윤또
-   - 로고 디자인 : zeeneemo
+   - 로고 디자인 : [geg_ole](https://www.instagram.com/geg_ole)
 - 진행 기간
     - 기획: 2022.03.27 ~ 2022.04.18
     - 개발: 2022.05.19 ~ 진행 중
