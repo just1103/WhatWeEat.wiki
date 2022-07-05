@@ -3,6 +3,8 @@
 - 팀원
    - iOS : [호댕](https://github.com/yanghojoon), [애플사이다](https://github.com/just1103)
    - 서버 : [핸손](https://github.com/handsone-u)  
+   - 앱 디자인 : 윤또
+   - 로고 디자인 : zeeneemo
 - 진행 기간
     - 기획: 2022.03.27 ~ 2022.04.18
     - 개발: 2022.05.19 ~ 진행 중
@@ -49,12 +51,13 @@
 |4월 Week-1|💡 기술 난이도 및 구현 방향 설정|서버 관련 피드백 요청|
 |4월 Week-2|🌐  DB 및 서버 API 설계|메뉴 DB 및 메뉴 추천로직 개발, 서버개발자 합류|
 |4월 Week-3|🍙  비즈니스 로직 설계|iOS 관련 피드백 요청, MVP 설정|
-|4월 Week-4|사전학습|객사오, MVVM, RxSwift 등 적용하여 사전 프로젝트 구현|
-|5월 Week-1|사전학습 및 서버 개발|MVVM, RxSwift 등 적용하여 사전 프로젝트 구현, 서버 개발|
-|5월 Week-2|사전학습 및 서버 개발|MVVM, RxSwift 등 적용하여 사전 프로젝트 구현, 서버 개발|
+|4월 Week-4|사전학습|객사오, MVVM, RxSwift를 적용한 사전 프로젝트 구현|
+|5월 Week-1|사전학습 및 서버 개발|MVVM, RxSwift 스터디, 서버 개발|
+|5월 Week-2|사전학습 및 서버 개발|MVVM, RxSwift 스터디, 서버 개발|
 |5월 Week-3|🍎 iOS 개발 착수|그라운드 룰 재설정, Figma 구체화, STEP 명세서 작성|
-|5월 Week-4|iOS STEP 1 개발|Launch Screen 및 Onboarding 페이지 구현, 디자이너 합류 및 디자인 컨셉 설정|
-|6월 Week-1|iOS STEP 2 개발|Home 화면 및 설정 화면 구현|
-|6월 Week-2|||
-|6월 Week-3|||
-|6월 Week-4|||
+|5월 Week-4|iOS STEP 1 완료|Launch Screen 및 Onboarding 페이지 구현, 디자이너 합류 및 디자인 컨셉 설정|
+|6월 Week-1|iOS STEP 2 완료|Home 및 설정 화면 구현, 디자인 구체화|
+|6월 Week-2|iOS STEP 3 완료|게임 화면 (혼밥메뉴결정 탭) 구현, 로컬 서버 테스트|
+|6월 Week-3|iOS STEP 4 완료|게임 화면 (함께메뉴결정 탭) 구현, 리모트 서버 테스트|
+|6월 Week-4|디자인 개선 및 코드 리팩토링|가독성 및 통일성 고려하여 디자인 개선, 앱 사용 시나리오 수정 및 디버깅|
+|7월 Week-1|AppStore 앱 심사신청 준비|-|
