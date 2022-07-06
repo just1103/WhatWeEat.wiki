@@ -1,5 +1,5 @@
 # 우리뭐먹지 프로젝트
-## 프로젝트 소개
+## 🍙 프로젝트 소개
 - 팀원
    - iOS : [호댕](https://github.com/yanghojoon), [애플사이다](https://github.com/just1103)
    - 서버 : [핸손](https://github.com/handsone-u)  
@@ -16,7 +16,7 @@
     - 라이브러리 : RxSwift, Firebase, Realm, SwiftLint, Lottie / Spring boot
     - Deployment Target : iOS 14.0   
 
-## 그라운드 룰
+## 🍙 그라운드 룰
 - [Code Convention](https://github.com/just1103/WhatWeEat/wiki/Code-Convention)
 - [Commit Convention](https://github.com/just1103/WhatWeEat/wiki/Commit-Convention)
 - 협업
@@ -28,12 +28,12 @@
       - 새로운 Feature를 추가할 때마다 아래의 양식으로 PR을 작성하여 프로젝트 히스토리 (배경, 작업 내용, 테스트 방법 등)를 관리합니다.
       - PR Label (bug, emergency, feature)을 사용하여 작업을 구분했습니다.
 
-## 로직 및 Reference
+## 🍙 로직 및 Reference
 - [메뉴 DB 및 메뉴추천 로직](https://docs.google.com/spreadsheets/d/1iYE7jHOpe_znodZOrg_1Y79_6pmGNC5TpkhEP2yIJFc/edit#gid=0)
 - 프로젝트 와이어프레임 ([Figma](https://www.figma.com/file/c5SLMn7VqX75hMMIPOS7GR/Eat?node-id=0%3A1))
 - 서버 API (추가 예정)
 
-## 프로젝트 명세서 및 관련 PR
+## 🍙 프로젝트 명세서 및 관련 PR
 ### STEP1. `Onboarding` 화면 구현
 - [PR-1. Feature/landing: 앱을 처음 실행하는 경우 온보딩 페이지를 실행하도록 합니다](https://github.com/just1103/WhatWeEat/pull/1)
 - [PR-2. Realm을 연동하여 못먹는음식 데이터를 Local DB에 저장합니다](https://github.com/just1103/WhatWeEat/pull/2)
@@ -48,20 +48,20 @@
 - [PR-8. 결과확인하기 버튼을 탭하면 게임결과 화면을 보여줍니다](https://github.com/just1103/WhatWeEat/pull/8)
 - [PR-9. 일부 앱사용 로직 및 디자인을 수정했습니다](https://github.com/just1103/WhatWeEat/pull/9)
 
-## 주간 일정
+## 🍙 주간 일정
 |일정|주제|내용|
 |-|-|-|
 |3월 Week-5|💡 아이디어 회의|브레인 스토밍, 와이어프레임 및 Figma 작성|
 |4월 Week-1|💡 기술 난이도 및 구현 방향 설정|서버 관련 피드백 요청|
 |4월 Week-2|🌐  DB 및 서버 API 설계|메뉴 DB 및 메뉴 추천로직 개발, 서버개발자 합류|
-|4월 Week-3|🍙  비즈니스 로직 설계|iOS 관련 피드백 요청, MVP 설정|
+|4월 Week-3|🤖  비즈니스 로직 설계|iOS 관련 피드백 요청, MVP 설정|
 |4월 Week-4|사전학습|객사오, MVVM, RxSwift를 적용한 사전 프로젝트 구현|
 |5월 Week-1|사전학습 및 서버 개발|MVVM, RxSwift 스터디, 서버 개발|
 |5월 Week-2|사전학습 및 서버 개발|MVVM, RxSwift 스터디, 서버 개발|
 |5월 Week-3|🍎 iOS 개발 착수|그라운드 룰 재설정, Figma 구체화, STEP 명세서 작성|
 |5월 Week-4|iOS STEP 1 완료|Launch Screen 및 Onboarding 페이지 구현, 디자이너 합류 및 디자인 컨셉 설정|
-|6월 Week-1|iOS STEP 2 완료|Home 및 설정 화면 구현, 디자인 구체화|
+|6월 Week-1|iOS STEP 2 완료, 🎨 디자인 구체화|Home 및 설정 화면 구현, 디자인 구체화|
 |6월 Week-2|iOS STEP 3 완료|게임 화면 (혼밥메뉴결정 탭) 구현, 로컬 서버 테스트|
 |6월 Week-3|iOS STEP 4 완료|게임 화면 (함께메뉴결정 탭) 구현, 리모트 서버 테스트|
 |6월 Week-4|디자인 개선 및 코드 리팩토링|디자인 개선, 앱 사용 시나리오 수정 및 디버깅|
-|7월 Week-1|AppStore 앱 심사 신청|AppStore 미리보기 화면 및 서비스 소개 문구 등 제작|
+|7월 Week-1|AppStore 앱 심사 신청|AppStore 서비스 소개 문구 및 화면 제작|
