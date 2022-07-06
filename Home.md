@@ -6,14 +6,14 @@
    - 앱 디자인 : 윤또
    - 로고 디자인 : [geg_ole](https://www.instagram.com/geg_ole)
 - 진행 기간
-    - 기획: 2022.03.27 ~ 2022.04.18
-    - 개발: 2022.05.19 ~ 진행 중
+    - 기획 : 2022.03.27 ~ 2022.04.18 (약 2주)
+    - 개발 : 2022.05.19 ~ 2022.07.07 (약 9주)
 - Architecture : MVVM-C (ViewModel 복잡도 증가 시 CleanArchitecture 적용 예정)
 - ⚙️ 기술 스택    
     - 개발 환경 
-        - iOS: swift 5, xcode 13.4
-        - 서버: Java 17, IntelliJ IDEA
-    - 라이브러리: RxSwift, Firebase, RealM, SwiftLint, Spring boot, Lottie
+        - iOS : swift 5, xcode 13.4
+        - 서버 : Java 17, IntelliJ IDEA
+    - 라이브러리 : RxSwift, Firebase, Realm, SwiftLint, Lottie / Spring boot
     - Deployment Target : iOS 14.0   
 
 ## 그라운드 룰
@@ -33,16 +33,20 @@
 - 프로젝트 와이어프레임 ([Figma](https://www.figma.com/file/c5SLMn7VqX75hMMIPOS7GR/Eat?node-id=0%3A1))
 - 서버 API (추가 예정)
 
-## 프로젝트 명세서
-### STEP1. Launch Screen 및 Onboarding 페이지 구현
+## 프로젝트 명세서 및 관련 PR
+### STEP1. `Onboarding` 화면 구현
 - [PR-1. Feature/landing: 앱을 처음 실행하는 경우 온보딩 페이지를 실행하도록 합니다](https://github.com/just1103/WhatWeEat/pull/1)
-- [PR-2. RealM 연동하여 못먹는음식 데이터를 Local DB에 저장합니다](https://github.com/just1103/WhatWeEat/pull/2)
-### STEP2. Home 화면 및 설정 화면 구현
+- [PR-2. Realm을 연동하여 못먹는음식 데이터를 Local DB에 저장합니다](https://github.com/just1103/WhatWeEat/pull/2)
+### STEP2. Tab Bar의 `Home` 화면 및 `설정` 화면 구현
 - [PR-3. 앱 최초실행 시 OnboardingPage, 그 이후에는 MainTabBarController의 Home 화면을 보여줍니다](https://github.com/just1103/WhatWeEat/pull/3)
 - [PR-4. 함께메뉴결정 탭 및 혼밥메뉴결정 탭의 미니게임 준비 화면을 보여줍니다](https://github.com/just1103/WhatWeEat/pull/4)
 - [PR-5. 네트워크를 구현하여 홈 탭 및 함께메뉴결정 탭에 서버 데이터를 반영합니다](https://github.com/just1103/WhatWeEat/pull/5)
-### STEP3. 미니게임 구현
-### STEP4. 추천메뉴 결과 화면 및 식당 지도 구현
+- [PR-6. Main 화면의 NavigationBar 우상단의 설정 버튼을 탭하면 설정 화면이 나타납니다](https://github.com/just1103/WhatWeEat/pull/6)
+### STEP3. `미니게임` 화면 및 애니메이션 구현
+- [PR-7. Game 화면 및 Game 결과대기 화면을 구현했습니다](https://github.com/just1103/WhatWeEat/pull/7)
+### STEP4. `미니게임 결과` 화면 구현 및 리팩토링
+- [PR-8. 결과확인하기 버튼을 탭하면 게임결과 화면을 보여줍니다](https://github.com/just1103/WhatWeEat/pull/8)
+- [PR-9. 일부 앱사용 로직 및 디자인을 수정했습니다](https://github.com/just1103/WhatWeEat/pull/9)
 
 ## 주간 일정
 |일정|주제|내용|
@@ -59,5 +63,5 @@
 |6월 Week-1|iOS STEP 2 완료|Home 및 설정 화면 구현, 디자인 구체화|
 |6월 Week-2|iOS STEP 3 완료|게임 화면 (혼밥메뉴결정 탭) 구현, 로컬 서버 테스트|
 |6월 Week-3|iOS STEP 4 완료|게임 화면 (함께메뉴결정 탭) 구현, 리모트 서버 테스트|
-|6월 Week-4|디자인 개선 및 코드 리팩토링|가독성 및 통일성 고려하여 디자인 개선, 앱 사용 시나리오 수정 및 디버깅|
-|7월 Week-1|AppStore 앱 심사신청 준비|-|
+|6월 Week-4|디자인 개선 및 코드 리팩토링|디자인 개선, 앱 사용 시나리오 수정 및 디버깅|
+|7월 Week-1|AppStore 앱 심사 신청|AppStore 미리보기 화면 및 서비스 소개 문구 등 제작|
