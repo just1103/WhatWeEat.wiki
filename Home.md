@@ -15,6 +15,7 @@
         - 서버 : Java 17, IntelliJ IDEA
     - 라이브러리 : RxSwift, Firebase, Realm, SwiftLint, Lottie / Spring boot
     - Deployment Target : iOS 14.0   
+- 🔗 [앱 다운로드 링크](https://apps.apple.com/app/1632157845)
 
 ## 🍙 그라운드 룰
 - [Code Convention](https://github.com/just1103/WhatWeEat/wiki/Code-Convention)
