@@ -1,6 +1,6 @@
 # 우리뭐먹지 프로젝트
 ## 🍙 프로젝트 소개
-- 미니게임으로 사용자의 취향을 분석하여 혼자 또는 여럿이서 먹을 메뉴를 추천해주는 iOS 앱   
+- 미니게임으로 사용자의 취향을 분석하여 혼자 또는 여럿이서 먹을 식사메뉴를 추천해주는 iOS 앱   
    🔗 [앱 다운로드 링크](https://apps.apple.com/app/1632157845)
    <img width="1152" alt="image" src="https://user-images.githubusercontent.com/70856586/178147195-49f6ccd8-1972-44aa-8abf-8e054bdc8839.png">
 
@@ -36,7 +36,7 @@
 ## 🍙 로직 및 Reference
 - [메뉴 DB 및 메뉴추천 로직](https://docs.google.com/spreadsheets/d/1iYE7jHOpe_znodZOrg_1Y79_6pmGNC5TpkhEP2yIJFc/edit#gid=0)
 - 프로젝트 와이어프레임 ([Figma](https://www.figma.com/file/c5SLMn7VqX75hMMIPOS7GR/Eat?node-id=0%3A1))
-- 서버 API (추가 예정)
+- [서버 API](https://whatweeat.postman.co/workspace/restAPI~3eb40645-3ade-4675-b5dd-d93b16ce47d1/collection/15441353-49778b13-f83e-4cd3-9ce6-00901868f722?ctx=documentation)
 
 ## 🍙 프로젝트 명세서 및 관련 PR
 ### STEP1. `Onboarding` 화면 구현
