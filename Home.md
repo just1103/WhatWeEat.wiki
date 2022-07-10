@@ -1,5 +1,9 @@
 # 우리뭐먹지 프로젝트
 ## 🍙 프로젝트 소개
+- 미니게임으로 사용자의 취향을 분석하여 혼자 또는 여럿이서 먹을 메뉴를 추천해주는 iOS 앱   
+   🔗 [앱 다운로드 링크](https://apps.apple.com/app/1632157845)
+   <img width="1152" alt="image" src="https://user-images.githubusercontent.com/70856586/178147195-49f6ccd8-1972-44aa-8abf-8e054bdc8839.png">
+
 - 팀원
    - iOS : [호댕](https://github.com/yanghojoon), [애플사이다](https://github.com/just1103)
    - 서버 : [핸손](https://github.com/handsone-u)  
@@ -8,6 +12,7 @@
 - 진행 기간
     - 기획 : 2022.03.27 ~ 2022.04.18 (약 2주)
     - 개발 : 2022.05.19 ~ 2022.07.07 (약 9주)
+    - 출시 : 2022.07.07
 - Architecture : MVVM-C (ViewModel 복잡도 증가 시 CleanArchitecture 적용 예정)
 - ⚙️ 기술 스택    
     - 개발 환경 
@@ -15,7 +20,6 @@
         - 서버 : Java 17, IntelliJ IDEA
     - 라이브러리 : RxSwift, Firebase, Realm, SwiftLint, Lottie / Spring boot
     - Deployment Target : iOS 14.0   
-- 🔗 [앱 다운로드 링크](https://apps.apple.com/app/1632157845)
 
 ## 🍙 그라운드 룰
 - [Code Convention](https://github.com/just1103/WhatWeEat/wiki/Code-Convention)
@@ -65,4 +69,4 @@
 |6월 Week-2|iOS STEP 3 완료|게임 화면 (혼밥메뉴결정 탭) 구현, 로컬 서버 테스트|
 |6월 Week-3|iOS STEP 4 완료|게임 화면 (함께메뉴결정 탭) 구현, 리모트 서버 테스트|
 |6월 Week-4|디자인 개선 및 코드 리팩토링|디자인 개선, 앱 사용 시나리오 수정 및 디버깅|
-|7월 Week-1|AppStore 앱 심사 신청|AppStore 서비스 소개 문구 및 화면 제작|
+|7월 Week-1|🚀 AppStore 앱 심사신청 및 출시|AppStore 서비스 소개 문구 및 화면 제작|
