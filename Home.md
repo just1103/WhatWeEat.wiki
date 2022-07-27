@@ -35,7 +35,7 @@
 
 ## 🍙 로직 및 Reference
 - [메뉴 DB 및 메뉴추천 로직](https://docs.google.com/spreadsheets/d/1iYE7jHOpe_znodZOrg_1Y79_6pmGNC5TpkhEP2yIJFc/edit#gid=0)
-- 프로젝트 와이어프레임 ([Figma](https://www.figma.com/file/c5SLMn7VqX75hMMIPOS7GR/Eat?node-id=0%3A1))
+- 프로젝트 와이어프레임 [Figma](https://www.figma.com/file/LLgD7lfcdx0ulNGxMY1GX2/WhatWeEat?node-id=0%3A1)
 - [서버 API](https://whatweeat.postman.co/workspace/restAPI~3eb40645-3ade-4675-b5dd-d93b16ce47d1/collection/15441353-49778b13-f83e-4cd3-9ce6-00901868f722?ctx=documentation)
 
 ## 🍙 프로젝트 명세서 및 관련 PR
